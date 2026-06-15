@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NAQAA - Produits de nettoyage et d'hygiène de qualité professionnelle. Efficace, parfumé et durable pour toutes les surfaces.">
+    <meta name="keywords" content="NAQAA, nettoyage, hygiène, javel, nettoyant, produits ménagers, Maroc">
+    <meta name="author" content="NAQAA">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="NAQAA - Produits de Nettoyage Professionnels">
+    <meta property="og:description" content="Découvrez la gamme complète de produits de nettoyage NAQAA - Qualité professionnelle, parfums durables.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="ar_AR">
+
+    <title>NAQAA - Produits de Nettoyage & Hygiène Professionnels</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-n">N</span>
+                <span class="loader-a">A</span>
+                <span class="loader-q">Q</span>
+                <span class="loader-a2">A</span>
+                <span class="loader-a3">A</span>
+            </div>
+            <div class="loader-tagline" data-i18n="loader.tagline">Qualité Professionnelle</div>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-text">NAQAA</span>
+                <span class="brand-dot">.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home" data-i18n="nav.home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products" data-i18n="nav.products">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fragrances" data-i18n="nav.fragrances">Parfums</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery" data-i18n="nav.gallery">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials" data-i18n="nav.testimonials">Avis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="lang-switcher">
+                        <button class="lang-btn active" data-lang="fr">FR</button>
+                        <span class="lang-divider">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-i18n="hero.badge">✨ Marque Premium d'Hygiène</div>
+                <h1 class="hero-title">
+                    <span class="hero-brand">NAQAA</span>
+                    <span class="hero-slogan" data-i18n="hero.title">La Propreté Redéfinie</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">
+                    Des produits de nettoyage et d'hygiène de qualité professionnelle, conçus pour offrir propreté, fraîcheur et protection durable à chaque foyer.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary-custom">
+                        <span data-i18n="hero.cta1">Découvrir nos produits</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline-custom">
+                        <i class="fas fa-phone"></i>
+                        <span data-i18n="hero.cta2">Nous contacter</span>
+                    </a>
+                </div>
+                <div class="hero-stats-mini">
+                    <div class="stat-mini">
+                        <i class="fas fa-leaf"></i>
+                        <span data-i18n="hero.mini1">100% Efficace</span>
+                    </div>
+                    <div class="stat-mini">
+                        <i class="fas fa-shield-alt"></i>
+                        <span data-i18n="hero.mini2">Qualité Pro</span>
+                    </div>
+                    <div class="stat-mini">
+                        <i class="fas fa-heart"></i>
+                        <span data-i18n="hero.mini3">Fiable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span data-i18n="hero.scroll">Défiler</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-bg"></div>
+                        <img src="images/hero-banner.jpg" alt="NAQAA" class="about-image" loading="lazy">
+                        <div class="about-floating-card">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <strong data-i18n="about.cardTitle">Qualité Certifiée</strong>
+                                <span data-i18n="about.cardSub">Standards internationaux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <div class="section-label" data-i18n="about.label">À Propos de Nous</div>
+                    <h2 class="section-title" data-i18n="about.title">L'Excellence au Service de la Propreté</h2>
+                    <p class="about-text" data-i18n="about.text1">
+                        NAQAA est une marque marocaine dédiée à fournir des solutions de nettoyage et d'hygiène de qualité supérieure. Depuis notre création, nous nous engageons à offrir des produits efficaces, sûrs et agréablement parfumés.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+                            <div>
+                                <h5 data-i18n="about.missionTitle">Notre Mission</h5>
+                                <p data-i18n="about.missionText">Offrir à chaque foyer marocain des produits de nettoyage efficaces, sûrs et accessibles.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-icon"><i class="fas fa-eye"></i></div>
+                            <div>
+                                <h5 data-i18n="about.visionTitle">Notre Vision</h5>
+                                <p data-i18n="about.visionText">Devenir la référence en matière d'hygiène et de propreté au Maroc et au-delà.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-icon"><i class="fas fa-gem"></i></div>
+                            <div>
+                                <h5 data-i18n="about.qualityTitle">Engagement Qualité</h5>
+                                <p data-i18n="about.qualityText">Des formulations rigoureusement testées pour garantir performance et sécurité.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="stat-card reveal">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-number" data-count="1000">0</div>
+                        <div class="stat-label" data-i18n="stats.s1">+ Clients Satisfaits</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card reveal">
+                        <div class="stat-icon"><i class="fas fa-truck"></i></div>
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label" data-i18n="stats.s2">+ Distributeurs</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card reveal">
+                        <div class="stat-icon"><i class="fas fa-box-open"></i></div>
+                        <div class="stat-number" data-count="10">0</div>
+                        <div class="stat-label" data-i18n="stats.s3">+ Produits Premium</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="section why-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="why.label">Nos Atouts</div>
+                <h2 class="section-title" data-i18n="why.title">Pourquoi Choisir NAQAA ?</h2>
+                <p class="section-desc" data-i18n="why.desc">Des avantages qui font la différence au quotidien</p>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4 data-i18n="why.f1Title">Qualité Pro</h4>
+                        <p data-i18n="why.f1Desc">Formulations professionnelles testées et approuvées pour des résultats impeccables.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">
+                            <i class="fas fa-spray-can-sparkles"></i>
+                        </div>
+                        <h4 data-i18n="why.f2Title">Parfums Longue Durée</h4>
+                        <p data-i18n="why.f2Desc">Des fragrances élégantes qui persistent et transforment votre intérieur.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-virus"></i>
+                        </div>
+                        <h4 data-i18n="why.f3Title">Désinfection Puissante</h4>
+                        <p data-i18n="why.f3Desc">Élimine 99.9% des bactéries et germes pour une hygiène parfaite.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <h4 data-i18n="why.f4Title">Toutes Surfaces</h4>
+                        <p data-i18n="why.f4Desc">Adaptés à tous types de surfaces : sol, cuisine, salle de bain et plus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS ========== -->
+    <section id="products" class="section products-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="products.label">Notre Gamme</div>
+                <h2 class="section-title" data-i18n="products.title">Nos Produits Phares</h2>
+                <p class="section-desc" data-i18n="products.desc">Des solutions adaptées à chaque besoin de nettoyage</p>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/javel-marine.jpg" alt="Javel Marine" loading="lazy">
+                            <div class="product-tag" data-i18n="products.popular">Populaire</div>
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p1Name">Javel Marine</h4>
+                            <p data-i18n="products.p1Desc">Eau de javel parfum marine pour une propreté fraîche et une désinfection totale.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/javel-citron.jpg" alt="Javel Citron" loading="lazy">
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p2Name">Javel Citron</h4>
+                            <p data-i18n="products.p2Desc">Javel au parfum citronné pour éliminer les taches et parfumer agréablement.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/rosy-cleanser.jpg" alt="Nettoyant Rose" loading="lazy">
+                            <div class="product-tag" data-i18n="products.new">Nouveau</div>
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p3Name">Nettoyant Rose</h4>
+                            <p data-i18n="products.p3Desc">Nettoyant parfum rose, idéal pour les surfaces délicates avec une fragrance florale.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/citron-cleanser.jpg" alt="Nettoyant Citron" loading="lazy">
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p4Name">Nettoyant Citron</h4>
+                            <p data-i18n="products.p4Desc">Puissance du citron pour dégraisser et faire briller toutes vos surfaces.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/oud-cleanser.jpg" alt="Nettoyant Oud" loading="lazy">
+                            <div class="product-tag" data-i18n="products.premium">Premium</div>
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p5Name">Nettoyant Oud</h4>
+                            <p data-i18n="products.p5Desc">Une touche d'oud oriental pour une expérience unique et raffinée.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <img src="images/lavande-cleanser.jpg" alt="Nettoyant Lavande" loading="lazy">
+                        </div>
+                        <div class="product-body">
+                            <h4 data-i18n="products.p6Name">Nettoyant Lavande</h4>
+                            <p data-i18n="products.p6Desc">Douceur apaisante de la lavande pour une maison fraîche et relaxante.</p>
+                            <a href="https://wa.me/212626886442" class="product-link" target="_blank" rel="noopener">
+                                <span data-i18n="products.order">Commander</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FRAGRANCES ========== -->
+    <section id="fragrances" class="section fragrances-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="fragrances.label">Collections</div>
+                <h2 class="section-title" data-i18n="fragrances.title">Nos Familles de Parfums</h2>
+                <p class="section-desc" data-i18n="fragrances.desc">Des fragrances uniques pour chaque préférence</p>
+            </div>
+            <div class="row g-4 mt-4 justify-content-center">
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="fragrance-card reveal">
+                        <div class="fragrance-icon rose">🌹</div>
+                        <h5 data-i18n="fragrances.rose">Rose</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="fragrance-card reveal">
+                        <div class="fragrance-icon lemon">🍋</div>
+                        <h5 data-i18n="fragrances.lemon">Citron</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="fragrance-card reveal">
+                        <div class="fragrance-icon lavender">💜</div>
+                        <h5 data-i18n="fragrances.lavender">Lavande</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="fragrance-card reveal">
+                        <div class="fragrance-icon oud">🪵</div>
+                        <h5 data-i18n="fragrances.oud">Oud</h5>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="fragrance-card reveal">
+                        <div class="fragrance-icon marine">🌊</div>
+                        <h5 data-i18n="fragrances.marine">Marine</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="gallery.label">Galerie</div>
+                <h2 class="section-title" data-i18n="gallery.title">Notre Univers en Images</h2>
+                <p class="section-desc" data-i18n="gallery.desc">Découvrez nos produits et notre savoir-faire</p>
+            </div>
+            <div class="gallery-grid mt-4">
+                <div class="gallery-item reveal" data-index="0">
+                    <img src="images/gallery1.jpg" alt="Gallery 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="1">
+                    <img src="images/gallery2.jpg" alt="Gallery 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="2">
+                    <img src="images/gallery3.jpg" alt="Gallery 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-index="3">
+                    <img src="images/gallery4.jpg" alt="Gallery 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+        <img src="" alt="" id="lightboxImg">
+    </div>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="testimonials.label">Témoignages</div>
+                <h2 class="section-title" data-i18n="testimonials.title">Ce Que Disent Nos Clients</h2>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide mt-5 reveal" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text" data-i18n="testimonials.t1Text">"Les produits NAQAA ont transformé ma routine de nettoyage. Une qualité remarquable et des parfums exceptionnels !"</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                                <div>
+                                    <strong data-i18n="testimonials.t1Name">Fatima Zahra</strong>
+                                    <span data-i18n="testimonials.t1Role">Cliente Fidèle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text" data-i18n="testimonials.t2Text">"En tant que distributeur, je recommande NAQAA. La qualité constante et le service client sont irréprochables."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar"><i class="fas fa-user-tie"></i></div>
+                                <div>
+                                    <strong data-i18n="testimonials.t2Name">Karim Bennani</strong>
+                                    <span data-i18n="testimonials.t2Role">Distributeur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text" data-i18n="testimonials.t3Text">"Le parfum oud est incroyable ! Toute la maison sent bon pendant des heures. Bravo NAQAA pour ces produits."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                                <div>
+                                    <strong data-i18n="testimonials.t3Name">Sara El Amrani</strong>
+                                    <span data-i18n="testimonials.t3Role">Cliente</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OFFERS ========== -->
+    <section class="section offers-section">
+        <div class="container">
+            <div class="offers-card reveal">
+                <div class="offers-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h2 data-i18n="offers.title">Offres & Commandes</h2>
+                <p data-i18n="offers.desc">Pour les commandes en gros, les distributeurs et les partenariats, contactez-nous directement via WhatsApp.</p>
+                <a href="https://wa.me/212626886442" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-i18n="offers.cta">Discuter sur WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DISTRIBUTORS ========== -->
+    <section id="distributors" class="section distributor-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <div class="section-label" data-i18n="distributor.label">Partenariat</div>
+                    <h2 class="section-title" data-i18n="distributor.title">Devenez Distributeur NAQAA</h2>
+                    <p class="section-desc" data-i18n="distributor.desc">Rejoignez notre réseau de distributeurs et bénéficiez d'avantages exclusifs : prix préférentiels, support marketing, et produits à forte demande.</p>
+                    <ul class="distributor-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="distributor.b1">Prix grossiste avantageux</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="distributor.b2">Support marketing complet</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="distributor.b3">Livraison rapide</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-i18n="distributor.b4">Formation produit gratuite</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <div class="form-card">
+                        <h3 data-i18n="distributor.formTitle">Demande de Partenariat</h3>
+                        <form id="distributorForm" novalidate>
+                            <div class="form-floating-custom">
+                                <input type="text" id="dName" required>
+                                <label data-i18n="form.fullName">Nom complet</label>
+                            </div>
+                            <div class="form-floating-custom">
+                                <input type="text" id="dCompany" required>
+                                <label data-i18n="form.company">Nom de l'entreprise</label>
+                            </div>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="tel" id="dPhone" required>
+                                        <label data-i18n="form.phone">Téléphone</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="email" id="dEmail" required>
+                                        <label data-i18n="form.email">Email</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-floating-custom">
+                                <input type="text" id="dCity" required>
+                                <label data-i18n="form.city">Ville</label>
+                            </div>
+                            <div class="form-floating-custom">
+                                <textarea id="dMessage" rows="4" required></textarea>
+                                <label data-i18n="form.message">Votre message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100">
+                                <span data-i18n="form.submit">Envoyer la demande</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <div class="form-message" id="dFormMessage"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <div class="section-label" data-i18n="contact.label">Contact</div>
+                <h2 class="section-title" data-i18n="contact.title">Contactez-Nous</h2>
+                <p class="section-desc" data-i18n="contact.desc">Notre équipe est à votre écoute</p>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-lg-5 reveal">
+                    <div class="contact-info-card">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h5 data-i18n="contact.phoneLabel">Téléphone</h5>
+                                <a href="tel:+212604956417">+212 604 956 417</a>
+                                <a href="tel:+212626886442">+212 626 886 442</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <h5>WhatsApp</h5>
+                                <a href="https://wa.me/212626886442" target="_blank" rel="noopener">+212 626 886 442</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h5>Email</h5>
+                                <a href="#" data-i18n="contact.emailPlaceholder">contact@naqaa.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h5 data-i18n="contact.hoursLabel">Horaires</h5>
+                                <span data-i18n="contact.hours">Lun - Sam : 9h00 - 18h00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 reveal">
+                    <div class="form-card">
+                        <h3 data-i18n="contact.formTitle">Envoyez-nous un message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="text" id="cName" required>
+                                        <label data-i18n="form.fullName">Nom complet</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="email" id="cEmail" required>
+                                        <label data-i18n="form.email">Email</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-floating-custom">
+                                <input type="tel" id="cPhone" required>
+                                <label data-i18n="form.phone">Téléphone</label>
+                            </div>
+                            <div class="form-floating-custom">
+                                <textarea id="cMessage" rows="5" required></textarea>
+                                <label data-i18n="form.message">Votre message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100">
+                                <span data-i18n="form.submitContact">Envoyer le message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <div class="form-message" id="cFormMessage"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- Map Placeholder -->
+            <div class="map-placeholder reveal mt-5">
+                <div class="map-content">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h4 data-i18n="map.title">Notre Localisation</h4>
+                    <p data-i18n="map.desc">Carte interactive bientôt disponible</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <h3>NAQAA<span>.</span></h3>
+                        <p data-i18n="footer.about">Marque premium de produits de nettoyage et d'hygiène, dédiée à la qualité et à l'innovation pour des foyers propres et frais.</p>
+                        <div class="footer-social">
+                            <a href="https://wa.me/212626886442" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 data-i18n="footer.links">Liens Rapides</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+                        <li><a href="#products" data-i18n="nav.products">Produits</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 data-i18n="footer.contact">Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> <a href="tel:+212604956417">+212 604 956 417</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+212626886442">+212 626 886 442</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/212626886442" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><i class="fas fa-envelope"></i> <span data-i18n="contact.emailPlaceholder">contact@naqaa.com</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 data-i18n="footer.newsletter">Newsletter</h5>
+                    <p data-i18n="footer.newsletterDesc">Recevez nos dernières offres et nouveautés</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Email" data-placeholder-i18n="form.email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> NAQAA. <span data-i18n="footer.rights">Tous droits réservés</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING WHATSAPP ========== -->
+    <a href="https://wa.me/212626886442" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="pulse-ring"></span>
+    </a>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
